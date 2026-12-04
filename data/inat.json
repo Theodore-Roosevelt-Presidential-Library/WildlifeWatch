@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-03T11:25:43.363Z",
+ "generated": "2026-12-04T11:19:07.642Z",
  "source": "iNaturalist community observations, Theodore Roosevelt National Park (place 72793)",
  "window": {
-  "from": "2026-10-19",
-  "to": "2026-12-01",
+  "from": "2026-10-20",
+  "to": "2026-12-02",
   "delayDays": 2
  },
  "species": {
@@ -1028,7 +1028,7 @@
      2
     ]
    ],
-   "total": 21,
+   "total": 22,
    "month": [
     1,
     0,
@@ -1041,7 +1041,7 @@
     2,
     1,
     5,
-    2
+    3
    ],
    "hour": [
     0,
@@ -1070,12 +1070,18 @@
     0
    ],
    "units": {
-    "south": 21,
+    "south": 22,
     "north": 0
    },
    "recent": {
-    "count": 0,
-    "zones": []
+    "count": 1,
+    "zones": [
+     {
+      "zone": "s-paddock",
+      "count": 1,
+      "last": "2026-12-02"
+     }
+    ]
    }
   },
   "pronghorn": {
@@ -3035,7 +3041,7 @@
   2571,
   620,
   200,
-  109
+  110
  ],
  "failed": []
 }
