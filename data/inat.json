@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-06T11:19:15.976Z",
+ "generated": "2026-12-07T11:19:29.912Z",
  "source": "iNaturalist community observations, Theodore Roosevelt National Park (place 72793)",
  "window": {
-  "from": "2026-10-22",
-  "to": "2026-12-04",
+  "from": "2026-10-23",
+  "to": "2026-12-05",
   "delayDays": 2
  },
  "species": {
@@ -1968,11 +1968,11 @@
     "north": 59
    },
    "recent": {
-    "count": 2,
+    "count": 1,
     "zones": [
      {
       "zone": "s-cottonwood",
-      "count": 2,
+      "count": 1,
       "last": "2026-11-19"
      }
     ]
@@ -2092,14 +2092,8 @@
     "north": 8
    },
    "recent": {
-    "count": 1,
-    "zones": [
-     {
-      "zone": "s-cottonwood",
-      "count": 1,
-      "last": "2026-10-22"
-     }
-    ]
+    "count": 0,
+    "zones": []
    }
   },
   "badger": {
@@ -3037,7 +3031,7 @@
   1902,
   5573,
   5238,
-  3760,
+  3761,
   2571,
   620,
   200,
